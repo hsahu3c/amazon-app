@@ -2,7 +2,7 @@
   "require": {
     "phalcon/incubator": "^2.0",
     "lusitanian/oauth": "^0.8.11",
-    "guzzlehttp/guzzle": "^7.4.5",
+    "guzzlehttp/guzzle": "^8.0.0",
     "mongodb/mongodb": "^1.10",
     "predis/predis": "^1.1",
     "phpmailer/phpmailer": "^6.0",
